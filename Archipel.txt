@@ -1,0 +1,86 @@
+Product Requirements Document: Archipel
+1. Product Overview
+Archipel is a mobile app designed to serve as a long-term memory aid, helping users manage and track reminders, tasks, and contextual information across various life domains to prevent overlooking personal aspects amid busy schedules. Inspired by the movie "Inside Out," the app organizes content into thematic "islands" (e.g., for people, events, and self-reflection), allowing users to log interactions with friends, set recurring "quests" (tasks like changing sheets every two weeks or weekly laundry), track milestones such as birthdays and anniversaries with countdowns, and allocate energy percentages toward goals. It integrates push notifications for timely alerts and calendar syncing for seamless organization, evolving into a comprehensive tool that blends productivity with mental health support to ensure balanced life management.
+
+4. Key Features
+Features are prioritized using the MoSCoW method based on user input, focusing on core long-term tracking functionality first, with enhancements for engagement and integration.
+
+Must Have:
+Quest creation and management: Users can create customizable tasks (quests) with recurrence settings (e.g., every two weeks for sheet changes, weekly on Sundays for laundry, medicine reminders).
+Domain-based organization: "Islands" for categorizing content (e.g., People Island for friend interactions and notes like "training for marathon," Events Island for birthdays/anniversaries/countdowns, Self Island for energy allocation percentages, short-term/long-term goals).
+Reminder tracking: Log last interactions (e.g., when last talked to friends), recurring chores, and milestones.
+Push notifications: Timely alerts for quests, countdowns, and reminders.
+Should Have:
+Calendar integration: Sync quests and events with device calendars (e.g., Google Calendar or iOS Calendar) for automatic reminders and visibility.
+Contextual logging: Add notes to people or events for memory aid (e.g., friend details, anniversary significance).
+Could Have:
+Contacts integration: Pull in birthdays/anniversaries from device contacts for auto-population.
+Mental health blending: Gamified elements like unlocking island features upon quest completion, with reflective prompts for self-tab.
+Countdown timers: Visual counters for upcoming events (e.g., race day).
+Won't Have (for initial versions):
+Advanced offline mode (app assumes online connectivity for most features).
+Social sharing or multi-user collaboration.
+AI-driven suggestions (e.g., auto-generating quests based on patterns).
+5. Technical Requirements
+The app will be built as a cross-platform mobile application targeting iOS and Android, with an initial focus on iOS. The tech stack leverages the developer's familiarity with React/TypeScript for efficient development, using Claude AI for code assistance where needed.
+
+Tech Stack:
+Frontend: React Native (with TypeScript) for building the UI and handling cross-platform compatibility, enabling iOS/Android deployment without separate native setups (e.g., avoiding immediate Xcode configuration).
+Backend/Database: Firebase (preferred due to recent experience; Supabase as alternative) for real-time data storage, authentication, and cloud functions. This supports quest tracking, user data persistence, and scalability for notifications.
+Notifications: Firebase Cloud Messaging (FCM) for push notifications.
+Integrations: Device calendar APIs (e.g., EventKit for iOS, Google Calendar API) for syncing; contacts API for future integration.
+Performance Requirements:
+App should load screens in under 2 seconds on standard devices (e.g., iPhone 12 or equivalent Android).
+Support for up to 1,000 active users initially, with Firebase's auto-scaling handling growth.
+Basic offline support for viewing existing quests (via local caching), but not emphasized as a core need.
+Security Standards:
+Data encryption: Use Firebase's built-in security rules for access control and encrypt sensitive user data (e.g., personal notes, goals) at rest and in transit using HTTPS and client-side libraries like CryptoJS if required.
+Compliance: Adhere to GDPR and CCPA for data privacy, with user consent prompts for integrations (e.g., calendar access).
+Authentication: Firebase Auth for secure user sign-up/login (email/password or social logins).
+Version Control: GitHub for code repository and collaboration.
+6. UX/UI Design Requirements
+The app's design prioritizes ADHD-friendliness, drawing from WebAIM's cognitive accessibility guidelines to minimize cognitive load through simplicity, consistency, and distraction-free interfaces. It adopts a gamified, thematic approach inspired by the Finch self-care app's user flows, which emphasize low-friction onboarding, playful engagement, and motivational elements without overwhelming users.
+
+Design Principles:
+ADHD-Friendly: Succinct content with short paragraphs/lists; consistent navigation (e.g., predictable tab bar for islands); no distractions (e.g., no auto-playing animations, ample white space, disableable subtle effects); clear headings/breadcrumbs/search for findability; multi-modal presentation (text + icons); high contrast/large text; error-tolerant forms (e.g., auto-save drafts).
+Overall Style: Calming and adventurous, with a "Personal Memory Archipelago" theme—serene island visuals for domains, lightweight gamification (e.g., quest completion unlocks island "bridges").
+Accessibility: WCAG 2.1 AA compliance, including voice-over support (e.g., screen reader compatibility), color-blind modes (high contrast alternatives), and customizable text sizes/animations.
+Brand Guidelines:
+Name: Archipel.
+Tagline: "Navigate Your Life's Islands – Remember, Reflect, Thrive."
+Color Scheme: Soft ocean blue (#5DADE2) for backgrounds; lush green (#27AE60) for growth accents; warm yellow (#F4D03F) for subtle highlights; neutrals like light gray (#F0F3F4) and dark gray (#34495E) for text (ensuring 4.5:1 contrast).
+Fonts: Sans-serif (e.g., Open Sans for readability) for body text; bold variants for headings.
+Logo: Stylized archipelago icon (3-4 floating islands with bridges, central glowing orb for memory); simple line art in blue/green, with optional subtle float animation (toggleable).
+User Flows (Inspired by Finch App):
+Onboarding: Splash screen with logo; quick personalization (name, initial goals); guided slides introducing islands/quests; notification permissions; simple quest setup prompt; transition to home hub (5-10 screens, fun and mindless with motivational copy like "Build your first island!").
+Adding a Quest: Single-screen form for name, domain (island), recurrence (e.g., dropdown for weekly/bi-weekly), notes; instant save with confirmation animation.
+Viewing Domains: Tabbed navigation to islands; home hub shows overview (e.g., active quests, countdowns, energy pie chart); tap island for detailed logs (e.g., people notes, event lists).
+Daily Interaction: Gentle push notifications lead to quick reflections (e.g., mark quest done, update energy splits); progress ties to visual rewards (e.g., island growth).
+Self-Tab Flow: Dedicated screen for energy percentage sliders, goal lists (short/long-term), with exportable summaries.
+7. Launch Plan
+The launch focuses on delivering a functional MVP quickly, prioritizing core mechanics over polished UX initially, with iterative improvements based on beta feedback. Target MVP launch by September/October 2025.
+
+Core Features for MVP: Basic quest creation/management with recurrence, island organization, reminder tracking, and push notifications. Defer should/could features like full calendar/contacts integration until post-MVP.
+Platform Priorities: iOS-only for initial launch (using React Native for future Android expansion).
+Beta Testing: Use TestFlight for distribution; aim for 100-500 beta users recruited via public builds, social media, or personal networks; collect feedback through in-app surveys and GitHub issues; run 4-6 week beta phase pre-launch for bug fixes and usability tweaks.
+Go-to-Market Timeline:
+Development Phase (July-August 2025): Build core functionality (quests, islands) using React Native/Firebase; integrate basic notifications; use GitHub for version control and Claude for code support.
+Testing Phase (August-September 2025): Internal alpha testing; TestFlight beta rollout; iterate on feedback, refine UX elements.
+Launch Phase (September/October 2025): Submit to App Store; public marketing via X (formerly Twitter), Reddit, and productivity forums to build interest and drive downloads/ratings.
+Post-Launch: Monitor for quick updates; plan Android version in Q4 2025.
+9. Risks & Mitigation
+Potential risks are identified based on the app's scope, tech stack, and development context, with strategies to minimize impact.
+
+Technical Risks:
+Scalability issues with Firebase (e.g., query limits or costs as user base grows).
+Mitigation: Properly configure Firebase indexes and security rules during setup; monitor usage via Firebase console; switch to Supabase if needed for cost efficiency; start with small-scale beta to test load.
+Integration failures (e.g., calendar syncing bugs).
+Mitigation: Use well-documented APIs; implement fallback manual entry; conduct thorough testing in beta.
+Market Risks:
+Low user adoption due to niche focus.
+Mitigation: Build public interest pre-launch via social channels; incorporate feedback loops in beta to refine features.
+Business/Development Risks:
+Delays due to developer's busy schedule (balancing side job, main job, school, personal life).
+Mitigation: Use GitHub for structured version control and milestones; break development into small, weekly sprints; leverage Claude AI for rapid prototyping to accelerate progress.
+Data security breaches.
+Mitigation: Implement encryption and compliance from day one; regular audits; user education on privacy in onboarding.

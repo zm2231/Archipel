@@ -1,0 +1,689 @@
+{
+  "master": {
+    "tasks": [
+      {
+        "id": "ARCH-001",
+        "title": "Project Setup and Environment Configuration",
+        "description": "Set up the development environment, version control, and basic project structure for the Archipel mobile app",
+        "status": "pending",
+        "priority": "high",
+        "domain": "setup",
+        "estimatedHours": 8,
+        "dependencies": [],
+        "subtasks": [
+          {
+            "id": "ARCH-001-1",
+            "title": "Initialize React Native project with TypeScript",
+            "status": "pending",
+            "estimatedHours": 2
+          },
+          {
+            "id": "ARCH-001-2",
+            "title": "Configure Firebase project and SDK integration",
+            "status": "pending",
+            "estimatedHours": 3
+          },
+          {
+            "id": "ARCH-001-3",
+            "title": "Set up GitHub repository with proper .gitignore and README",
+            "status": "pending",
+            "estimatedHours": 1
+          },
+          {
+            "id": "ARCH-001-4",
+            "title": "Configure development environment (iOS simulator, debugging tools)",
+            "status": "pending",
+            "estimatedHours": 2
+          }
+        ],
+        "tags": [
+          "setup",
+          "infrastructure"
+        ],
+        "notes": "Foundation for all development work"
+      },
+      {
+        "id": "ARCH-002",
+        "title": "Design System and UI Foundation",
+        "description": "Implement the core design system based on PRD specifications - colors, fonts, accessibility features",
+        "status": "pending",
+        "priority": "high",
+        "domain": "design",
+        "estimatedHours": 12,
+        "dependencies": [
+          "ARCH-001"
+        ],
+        "subtasks": [
+          {
+            "id": "ARCH-002-1",
+            "title": "Define color palette and theme constants",
+            "status": "pending",
+            "estimatedHours": 2
+          },
+          {
+            "id": "ARCH-002-2",
+            "title": "Set up typography system with Open Sans font family",
+            "status": "pending",
+            "estimatedHours": 2
+          },
+          {
+            "id": "ARCH-002-3",
+            "title": "Create reusable UI components (buttons, inputs, cards)",
+            "status": "pending",
+            "estimatedHours": 4
+          },
+          {
+            "id": "ARCH-002-4",
+            "title": "Implement accessibility features (contrast ratios, screen reader support)",
+            "status": "pending",
+            "estimatedHours": 3
+          },
+          {
+            "id": "ARCH-002-5",
+            "title": "Design and implement app logo and island graphics",
+            "status": "pending",
+            "estimatedHours": 1
+          }
+        ],
+        "tags": [
+          "design",
+          "ui",
+          "accessibility"
+        ],
+        "notes": "ADHD-friendly design principles from PRD"
+      },
+      {
+        "id": "ARCH-003",
+        "title": "User Authentication System",
+        "description": "Implement Firebase Auth for secure user registration and login",
+        "status": "pending",
+        "priority": "high",
+        "domain": "auth",
+        "estimatedHours": 10,
+        "dependencies": [
+          "ARCH-001"
+        ],
+        "subtasks": [
+          {
+            "id": "ARCH-003-1",
+            "title": "Set up Firebase Authentication configuration",
+            "status": "pending",
+            "estimatedHours": 2
+          },
+          {
+            "id": "ARCH-003-2",
+            "title": "Create login/register screens with form validation",
+            "status": "pending",
+            "estimatedHours": 4
+          },
+          {
+            "id": "ARCH-003-3",
+            "title": "Implement email/password authentication flows",
+            "status": "pending",
+            "estimatedHours": 3
+          },
+          {
+            "id": "ARCH-003-4",
+            "title": "Add authentication state management and route protection",
+            "status": "pending",
+            "estimatedHours": 1
+          }
+        ],
+        "tags": [
+          "auth",
+          "security",
+          "firebase"
+        ],
+        "notes": "Security foundation for user data"
+      },
+      {
+        "id": "ARCH-004",
+        "title": "Data Models and Firebase Schema",
+        "description": "Design and implement the database schema for users, quests, islands, and tracking data",
+        "status": "pending",
+        "priority": "high",
+        "domain": "backend",
+        "estimatedHours": 8,
+        "dependencies": [
+          "ARCH-003"
+        ],
+        "subtasks": [
+          {
+            "id": "ARCH-004-1",
+            "title": "Design Firestore collections structure (users, quests, islands)",
+            "status": "pending",
+            "estimatedHours": 2
+          },
+          {
+            "id": "ARCH-004-2",
+            "title": "Create TypeScript interfaces for data models",
+            "status": "pending",
+            "estimatedHours": 2
+          },
+          {
+            "id": "ARCH-004-3",
+            "title": "Implement Firebase security rules",
+            "status": "pending",
+            "estimatedHours": 3
+          },
+          {
+            "id": "ARCH-004-4",
+            "title": "Create database service layer with CRUD operations",
+            "status": "pending",
+            "estimatedHours": 1
+          }
+        ],
+        "tags": [
+          "database",
+          "firebase",
+          "models"
+        ],
+        "notes": "Data structure foundation for all features"
+      },
+      {
+        "id": "ARCH-005",
+        "title": "Core Navigation and Island Structure",
+        "description": "Implement the main navigation system with tabbed interface for different islands",
+        "status": "pending",
+        "priority": "high",
+        "domain": "navigation",
+        "estimatedHours": 10,
+        "dependencies": [
+          "ARCH-002"
+        ],
+        "subtasks": [
+          {
+            "id": "ARCH-005-1",
+            "title": "Set up React Navigation with tab navigator",
+            "status": "pending",
+            "estimatedHours": 3
+          },
+          {
+            "id": "ARCH-005-2",
+            "title": "Create home hub screen with overview functionality",
+            "status": "pending",
+            "estimatedHours": 3
+          },
+          {
+            "id": "ARCH-005-3",
+            "title": "Implement individual island screens (People, Events, Self)",
+            "status": "pending",
+            "estimatedHours": 4
+          }
+        ],
+        "tags": [
+          "navigation",
+          "ui",
+          "islands"
+        ],
+        "notes": "Core UX structure inspired by Inside Out islands"
+      },
+      {
+        "id": "ARCH-006",
+        "title": "Quest Management System (MVP Core)",
+        "description": "Implement the core quest creation, management, and tracking functionality",
+        "status": "pending",
+        "priority": "critical",
+        "domain": "quests",
+        "estimatedHours": 16,
+        "dependencies": [
+          "ARCH-004",
+          "ARCH-005"
+        ],
+        "subtasks": [
+          {
+            "id": "ARCH-006-1",
+            "title": "Create quest creation form with recurrence settings",
+            "status": "pending",
+            "estimatedHours": 4
+          },
+          {
+            "id": "ARCH-006-2",
+            "title": "Implement quest listing and management interface",
+            "status": "pending",
+            "estimatedHours": 4
+          },
+          {
+            "id": "ARCH-006-3",
+            "title": "Build quest completion tracking and status updates",
+            "status": "pending",
+            "estimatedHours": 4
+          },
+          {
+            "id": "ARCH-006-4",
+            "title": "Add quest categorization by island domains",
+            "status": "pending",
+            "estimatedHours": 2
+          },
+          {
+            "id": "ARCH-006-5",
+            "title": "Implement recurring quest scheduling logic",
+            "status": "pending",
+            "estimatedHours": 2
+          }
+        ],
+        "tags": [
+          "quests",
+          "core",
+          "mvp"
+        ],
+        "notes": "Must-have feature for MVP launch"
+      },
+      {
+        "id": "ARCH-007",
+        "title": "Push Notifications System",
+        "description": "Implement Firebase Cloud Messaging for quest reminders and milestone alerts",
+        "status": "pending",
+        "priority": "high",
+        "domain": "notifications",
+        "estimatedHours": 12,
+        "dependencies": [
+          "ARCH-006"
+        ],
+        "subtasks": [
+          {
+            "id": "ARCH-007-1",
+            "title": "Configure Firebase Cloud Messaging (FCM)",
+            "status": "pending",
+            "estimatedHours": 3
+          },
+          {
+            "id": "ARCH-007-2",
+            "title": "Implement notification permissions and setup",
+            "status": "pending",
+            "estimatedHours": 2
+          },
+          {
+            "id": "ARCH-007-3",
+            "title": "Create notification scheduling for quests",
+            "status": "pending",
+            "estimatedHours": 4
+          },
+          {
+            "id": "ARCH-007-4",
+            "title": "Handle notification taps and deep linking",
+            "status": "pending",
+            "estimatedHours": 3
+          }
+        ],
+        "tags": [
+          "notifications",
+          "fcm",
+          "reminders"
+        ],
+        "notes": "Essential for habit tracking functionality"
+      },
+      {
+        "id": "ARCH-008",
+        "title": "People Island Features",
+        "description": "Implement friend interaction tracking and contextual note-taking",
+        "status": "pending",
+        "priority": "medium",
+        "domain": "people",
+        "estimatedHours": 12,
+        "dependencies": [
+          "ARCH-006"
+        ],
+        "subtasks": [
+          {
+            "id": "ARCH-008-1",
+            "title": "Create people/contact management interface",
+            "status": "pending",
+            "estimatedHours": 4
+          },
+          {
+            "id": "ARCH-008-2",
+            "title": "Implement interaction logging (last talked to, notes)",
+            "status": "pending",
+            "estimatedHours": 4
+          },
+          {
+            "id": "ARCH-008-3",
+            "title": "Add contextual notes and memory aids for contacts",
+            "status": "pending",
+            "estimatedHours": 4
+          }
+        ],
+        "tags": [
+          "people",
+          "social",
+          "memory"
+        ],
+        "notes": "Helps maintain social connections"
+      },
+      {
+        "id": "ARCH-009",
+        "title": "Events Island and Countdown Features",
+        "description": "Implement birthday, anniversary tracking with countdown timers",
+        "status": "pending",
+        "priority": "medium",
+        "domain": "events",
+        "estimatedHours": 10,
+        "dependencies": [
+          "ARCH-006"
+        ],
+        "subtasks": [
+          {
+            "id": "ARCH-009-1",
+            "title": "Create event creation and management interface",
+            "status": "pending",
+            "estimatedHours": 4
+          },
+          {
+            "id": "ARCH-009-2",
+            "title": "Implement countdown timer calculations and display",
+            "status": "pending",
+            "estimatedHours": 3
+          },
+          {
+            "id": "ARCH-009-3",
+            "title": "Add event categorization (birthdays, anniversaries, etc.)",
+            "status": "pending",
+            "estimatedHours": 3
+          }
+        ],
+        "tags": [
+          "events",
+          "countdown",
+          "milestones"
+        ],
+        "notes": "Important dates and milestone tracking"
+      },
+      {
+        "id": "ARCH-010",
+        "title": "Self Island - Energy and Goals Tracking",
+        "description": "Implement energy allocation percentages and goal management for self-reflection",
+        "status": "pending",
+        "priority": "medium",
+        "domain": "self",
+        "estimatedHours": 14,
+        "dependencies": [
+          "ARCH-006"
+        ],
+        "subtasks": [
+          {
+            "id": "ARCH-010-1",
+            "title": "Create energy percentage allocation sliders/interface",
+            "status": "pending",
+            "estimatedHours": 4
+          },
+          {
+            "id": "ARCH-010-2",
+            "title": "Implement short-term and long-term goals management",
+            "status": "pending",
+            "estimatedHours": 5
+          },
+          {
+            "id": "ARCH-010-3",
+            "title": "Add goal progress tracking and reflection prompts",
+            "status": "pending",
+            "estimatedHours": 3
+          },
+          {
+            "id": "ARCH-010-4",
+            "title": "Create exportable summaries and reports",
+            "status": "pending",
+            "estimatedHours": 2
+          }
+        ],
+        "tags": [
+          "self",
+          "goals",
+          "reflection",
+          "energy"
+        ],
+        "notes": "Mental health and self-awareness features"
+      },
+      {
+        "id": "ARCH-011",
+        "title": "Onboarding Experience",
+        "description": "Create the guided onboarding flow inspired by Finch app UX patterns",
+        "status": "pending",
+        "priority": "medium",
+        "domain": "onboarding",
+        "estimatedHours": 10,
+        "dependencies": [
+          "ARCH-005",
+          "ARCH-007"
+        ],
+        "subtasks": [
+          {
+            "id": "ARCH-011-1",
+            "title": "Design and implement splash screen with logo animation",
+            "status": "pending",
+            "estimatedHours": 2
+          },
+          {
+            "id": "ARCH-011-2",
+            "title": "Create personalization screens (name, initial goals)",
+            "status": "pending",
+            "estimatedHours": 3
+          },
+          {
+            "id": "ARCH-011-3",
+            "title": "Build guided tour of islands and quest concepts",
+            "status": "pending",
+            "estimatedHours": 4
+          },
+          {
+            "id": "ARCH-011-4",
+            "title": "Implement notification permission request flow",
+            "status": "pending",
+            "estimatedHours": 1
+          }
+        ],
+        "tags": [
+          "onboarding",
+          "ux",
+          "tutorial"
+        ],
+        "notes": "First impression and user education"
+      },
+      {
+        "id": "ARCH-012",
+        "title": "Data Persistence and Offline Support",
+        "description": "Implement local caching for basic offline viewing capabilities",
+        "status": "pending",
+        "priority": "low",
+        "domain": "performance",
+        "estimatedHours": 8,
+        "dependencies": [
+          "ARCH-006"
+        ],
+        "subtasks": [
+          {
+            "id": "ARCH-012-1",
+            "title": "Set up local storage/SQLite for offline data",
+            "status": "pending",
+            "estimatedHours": 4
+          },
+          {
+            "id": "ARCH-012-2",
+            "title": "Implement sync logic between local and Firebase data",
+            "status": "pending",
+            "estimatedHours": 4
+          }
+        ],
+        "tags": [
+          "offline",
+          "performance",
+          "storage"
+        ],
+        "notes": "Basic offline support for quest viewing"
+      },
+      {
+        "id": "ARCH-013",
+        "title": "Security and Privacy Implementation",
+        "description": "Implement encryption, GDPR compliance, and privacy features",
+        "status": "pending",
+        "priority": "high",
+        "domain": "security",
+        "estimatedHours": 6,
+        "dependencies": [
+          "ARCH-004"
+        ],
+        "subtasks": [
+          {
+            "id": "ARCH-013-1",
+            "title": "Implement data encryption for sensitive information",
+            "status": "pending",
+            "estimatedHours": 3
+          },
+          {
+            "id": "ARCH-013-2",
+            "title": "Add GDPR/CCPA compliance features (data export, deletion)",
+            "status": "pending",
+            "estimatedHours": 2
+          },
+          {
+            "id": "ARCH-013-3",
+            "title": "Create privacy policy and consent flows",
+            "status": "pending",
+            "estimatedHours": 1
+          }
+        ],
+        "tags": [
+          "security",
+          "privacy",
+          "compliance"
+        ],
+        "notes": "Legal and security requirements"
+      },
+      {
+        "id": "ARCH-014",
+        "title": "Testing and Quality Assurance",
+        "description": "Implement comprehensive testing strategy for reliability",
+        "status": "pending",
+        "priority": "medium",
+        "domain": "testing",
+        "estimatedHours": 16,
+        "dependencies": [
+          "ARCH-006",
+          "ARCH-007"
+        ],
+        "subtasks": [
+          {
+            "id": "ARCH-014-1",
+            "title": "Set up unit testing framework and write core tests",
+            "status": "pending",
+            "estimatedHours": 6
+          },
+          {
+            "id": "ARCH-014-2",
+            "title": "Implement integration tests for Firebase operations",
+            "status": "pending",
+            "estimatedHours": 4
+          },
+          {
+            "id": "ARCH-014-3",
+            "title": "Create end-to-end testing for critical user flows",
+            "status": "pending",
+            "estimatedHours": 4
+          },
+          {
+            "id": "ARCH-014-4",
+            "title": "Set up automated testing pipeline",
+            "status": "pending",
+            "estimatedHours": 2
+          }
+        ],
+        "tags": [
+          "testing",
+          "quality",
+          "automation"
+        ],
+        "notes": "Ensure app reliability and user experience"
+      },
+      {
+        "id": "ARCH-015",
+        "title": "Performance Optimization",
+        "description": "Optimize app performance to meet PRD requirements (2-second load times)",
+        "status": "pending",
+        "priority": "medium",
+        "domain": "performance",
+        "estimatedHours": 8,
+        "dependencies": [
+          "ARCH-006"
+        ],
+        "subtasks": [
+          {
+            "id": "ARCH-015-1",
+            "title": "Implement lazy loading for screens and components",
+            "status": "pending",
+            "estimatedHours": 3
+          },
+          {
+            "id": "ARCH-015-2",
+            "title": "Optimize Firebase queries and implement pagination",
+            "status": "pending",
+            "estimatedHours": 3
+          },
+          {
+            "id": "ARCH-015-3",
+            "title": "Add performance monitoring and analytics",
+            "status": "pending",
+            "estimatedHours": 2
+          }
+        ],
+        "tags": [
+          "performance",
+          "optimization",
+          "monitoring"
+        ],
+        "notes": "Meet 2-second load time requirement"
+      },
+      {
+        "id": "ARCH-016",
+        "title": "App Store Preparation and Deployment",
+        "description": "Prepare app for iOS App Store submission and deployment",
+        "status": "pending",
+        "priority": "low",
+        "domain": "deployment",
+        "estimatedHours": 12,
+        "dependencies": [
+          "ARCH-014",
+          "ARCH-015"
+        ],
+        "subtasks": [
+          {
+            "id": "ARCH-016-1",
+            "title": "Create app store screenshots and promotional materials",
+            "status": "pending",
+            "estimatedHours": 4
+          },
+          {
+            "id": "ARCH-016-2",
+            "title": "Configure iOS build settings and certificates",
+            "status": "pending",
+            "estimatedHours": 4
+          },
+          {
+            "id": "ARCH-016-3",
+            "title": "Submit to TestFlight for beta testing",
+            "status": "pending",
+            "estimatedHours": 2
+          },
+          {
+            "id": "ARCH-016-4",
+            "title": "Prepare and submit App Store application",
+            "status": "pending",
+            "estimatedHours": 2
+          }
+        ],
+        "tags": [
+          "deployment",
+          "app-store",
+          "beta"
+        ],
+        "notes": "Final step for MVP launch"
+      }
+    ],
+    "metadata": {
+      "totalTasks": 16,
+      "totalEstimatedHours": 172,
+      "projectName": "Archipel Mobile App",
+      "createdAt": "2025-07-22",
+      "lastUpdated": "2025-07-22"
+    }
+  }
+}
