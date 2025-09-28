@@ -5,10 +5,26 @@ Archipel is a mobile app designed as a long-term memory aid, helping users manag
 
 ## Tech Stack
 - **Frontend**: React Native with TypeScript
-- **Backend/Database**: Firebase (Firestore, Auth, Cloud Functions)
-- **Notifications**: Firebase Cloud Messaging (FCM)
+- **Backend/Database**: Supabase (PostgreSQL, Auth, Row Level Security)
+- **Notifications**: Firebase Cloud Messaging (FCM) - Future implementation
 - **Platform**: iOS (initial), Android (future)
 - **Version Control**: GitHub
+
+## Supabase Configuration
+
+### Database URL
+- Project URL: https://qghtltrivdgetdrugkbg.supabase.co
+- Environment variable: `REACT_NATIVE_SUPABASE_ANON_KEY` (set in .env file)
+
+### Database Schema
+- `profiles` - User profile data (extends auth.users)
+- `quests` - Quest/task data with recurrence settings  
+- `quest_completions` - Completion tracking with mood and time data
+
+### Authentication
+- Email/password authentication via Supabase Auth
+- Automatic profile creation on user signup
+- Row Level Security (RLS) policies protect user data
 
 ## TaskMaster Integration
 
@@ -57,8 +73,8 @@ task-master analyze-complexity
 ### Current Task Status
 - **Total Tasks**: 16 main tasks, 59 subtasks  
 - **Estimated Hours**: 172 hours
-- **Completed**: ARCH-001 (Setup), ARCH-002 (Design System), ARCH-005 (Navigation)
-- **Current State**: Functional app with tab navigation and island screens
+- **Completed**: ARCH-001 (Setup), ARCH-002 (Design System), ARCH-003 (Authentication), ARCH-005 (Navigation), ARCH-006 (Quest Management)
+- **Current State**: Full auth system with Supabase, quest management with recurrence, island navigation
 
 ## Development Guidelines
 
@@ -69,11 +85,11 @@ task-master analyze-complexity
 - Ensure WCAG 2.1 AA accessibility compliance
 - Write unit tests for core functionality
 
-### Firebase Setup
-- Configure Firestore with proper security rules
-- Use Firebase Auth for user authentication
-- Implement FCM for push notifications
-- Follow Firebase best practices for scalability
+### Supabase Setup
+- Database migrations located in `/supabase/migrations/`
+- Row Level Security (RLS) policies configured for data protection
+- Email/password authentication with automatic profile creation
+- PostgreSQL database with proper indexes and constraints
 
 ### Development Commands
 ```bash

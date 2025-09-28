@@ -23,7 +23,7 @@ export const supabase = createClient<Database>(supabaseUrl, supabaseAnonKey, {
     storage: {
       getItem: async (key: string) => {
         try {
-          const { AsyncStorage } = await import('@react-native-async-storage/async-storage');
+          const AsyncStorage = (await import('@react-native-async-storage/async-storage')).default;
           return AsyncStorage.getItem(key);
         } catch (error) {
           console.error('Error accessing AsyncStorage:', error);
@@ -32,7 +32,7 @@ export const supabase = createClient<Database>(supabaseUrl, supabaseAnonKey, {
       },
       setItem: async (key: string, value: string) => {
         try {
-          const { AsyncStorage } = await import('@react-native-async-storage/async-storage');
+          const AsyncStorage = (await import('@react-native-async-storage/async-storage')).default;
           return AsyncStorage.setItem(key, value);
         } catch (error) {
           console.error('Error setting AsyncStorage item:', error);
@@ -40,7 +40,7 @@ export const supabase = createClient<Database>(supabaseUrl, supabaseAnonKey, {
       },
       removeItem: async (key: string) => {
         try {
-          const { AsyncStorage } = await import('@react-native-async-storage/async-storage');
+          const AsyncStorage = (await import('@react-native-async-storage/async-storage')).default;
           return AsyncStorage.removeItem(key);
         } catch (error) {
           console.error('Error removing AsyncStorage item:', error);

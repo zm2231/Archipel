@@ -9,17 +9,37 @@ import React from 'react';
 import { StatusBar, useColorScheme } from 'react-native';
 import { NavigationContainer } from '@react-navigation/native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { AuthProvider, useAuth } from './src/contexts/AuthContext';
 import { TabNavigator } from './src/navigation';
+import { AuthNavigator } from './src/navigation/AuthNavigator';
+import { LoadingScreen } from './src/screens/LoadingScreen';
 
-function App(): React.JSX.Element {
+// Main app content that uses auth context
+const AppContent: React.FC = () => {
+  const { user, isInitializing } = useAuth();
   const isDarkMode = useColorScheme() === 'dark';
 
+  // Show loading screen during initialization
+  if (isInitializing) {
+    return <LoadingScreen message="Initializing..." />;
+  }
+
+  return (
+    <>
+      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
+      {user ? <TabNavigator /> : <AuthNavigator />}
+    </>
+  );
+};
+
+function App(): React.JSX.Element {
   return (
     <SafeAreaProvider>
-      <NavigationContainer>
-        <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-        <TabNavigator />
-      </NavigationContainer>
+      <AuthProvider>
+        <NavigationContainer>
+          <AppContent />
+        </NavigationContainer>
+      </AuthProvider>
     </SafeAreaProvider>
   );
 }
